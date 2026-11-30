@@ -38,3 +38,7 @@ This workshop is intended for:
 
 - Basic familiarity with Python is expected
 - Experience with machine learning is preferable, but no prior experience with explainable AI is required
+
+## 2026
+
+{{ <youtube id="66H30iuzAO0"/> }}
